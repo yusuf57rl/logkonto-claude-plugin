@@ -1,0 +1,11 @@
+{
+  "name": "logkonto",
+  "displayName": "LogKonto",
+  "version": "0.1.0",
+  "description": "Skills and MCP connection for working with LogKonto in Claude: quotes, invoices, open items and month-end review. Preview.",
+  "author": {
+    "name": "LogKonto"
+  },
+  "license": "LicenseRef-LogKonto",
+  "keywords": ["invoicing", "bookkeeping", "quotes", "invoices"]
+}

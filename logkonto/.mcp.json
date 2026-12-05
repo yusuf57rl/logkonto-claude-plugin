@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "logkonto": {
+      "type": "http",
+      "url": "https://app.logkonto.de/mcp"
+    }
+  }
+}

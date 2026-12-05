@@ -1,0 +1,14 @@
+{
+  "name": "logkonto",
+  "description": "LogKonto plugin for Claude. Preview.",
+  "owner": {
+    "name": "LogKonto"
+  },
+  "plugins": [
+    {
+      "name": "logkonto",
+      "source": "./logkonto",
+      "description": "Skills and MCP connection for working with LogKonto in Claude: quotes, invoices, open items and month-end review. Preview."
+    }
+  ]
+}
